@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="nl">
 <head>
+<link rel="icon" href="../assets/icons/favicon.ico" sizes="any">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
@@ -41,16 +42,16 @@ a{color:var(--info)}
 /* login */
 .login{min-height:100vh;display:grid;place-items:center;padding:24px max(16px,env(safe-area-inset-left,0px))}
 .login-card{width:min(520px,100%);background:var(--card);border:1px solid var(--line);border-radius:18px;padding:34px;display:grid;gap:16px}
-.login-card .brand{display:flex;align-items:center;gap:12px}
-.login-card .brand img{width:96px}
+.login-card .brand{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.login-card .brand img{width:220px}
 .login-card h1{font-size:24px}
 .login-card ol{margin:0;padding-left:20px;color:var(--ink-2);display:grid;gap:4px}
 
 /* shell */
 .app{display:grid;grid-template-columns:232px minmax(0,1fr);min-height:100vh}
 .side{background:var(--dark);color:#fff;padding:20px 14px calc(20px + env(safe-area-inset-bottom,0px));position:sticky;top:0;height:100vh;overflow:auto;display:flex;flex-direction:column;gap:4px}
-.side .brand{display:flex;align-items:center;gap:10px;padding:0 8px 18px;font-weight:700;letter-spacing:.02em}
-.side .brand img{width:72px;border:1px solid rgba(255,255,255,.5)}
+.side .brand{display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding:0 8px 18px;font-weight:700;letter-spacing:.02em}
+.side .brand img{width:150px}
 .side button.nav{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;text-align:left;background:none;border:0;color:#d9d8d2;padding:9px 12px;border-radius:9px;font-weight:500}
 .side button.nav:hover{background:rgba(255,255,255,.08);color:#fff}
 .side button.nav.on{background:var(--yellow);color:var(--ink);font-weight:700}
@@ -180,7 +181,7 @@ pre.code{background:var(--dark);color:#EDEBE4;border-radius:12px;padding:16px;ov
 
 <div id="loginView" class="login" hidden>
   <form class="login-card" id="loginForm">
-    <div class="brand"><img src="../assets/logo.webp" alt="Vervat &amp; de Jong"><h1>Website beheer</h1></div>
+    <div class="brand"><img src="../assets/logo-licht.svg" alt="Vervat &amp; de Jong"><h1>Website beheer</h1></div>
     <p>Log in met een GitHub-sleutel (token) die schrijfrechten heeft op de website-repository.</p>
     <details>
       <summary><b>Hoe maak ik een sleutel?</b></summary>
@@ -206,7 +207,7 @@ pre.code{background:var(--dark);color:#EDEBE4;border-radius:12px;padding:16px;ov
 
 <div id="appView" class="app" hidden>
   <aside class="side" id="side">
-    <div class="brand"><img src="../assets/logo.webp" alt=""><span>Beheer</span></div>
+    <div class="brand"><img src="../assets/logo-donker.svg" alt=""><span>Beheer</span></div>
     <div id="navList" style="display:grid;gap:2px"></div>
     <div class="foot">
       <a href="../" target="_blank" rel="noopener">Bekijk live website ↗</a>
@@ -686,7 +687,7 @@ function buildEmail(src,lang){
 <div style="display:none;max-height:0;overflow:hidden;opacity:0">${ehtml(L(src.preheader))}</div>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#F3F3F0"><tr><td align="center" style="padding:24px 10px">
 <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="width:100%;max-width:600px;background:#FFFFFF;border-radius:14px;overflow:hidden">
- <tr><td style="background:#232322;padding:22px 32px"><a href="${ehtml(SITE_BASE)}"><img src="${ehtml(SITE_BASE)}assets/email/logo.png" width="150" alt="Vervat &amp; de Jong" style="display:block;border:0"></a></td></tr>
+ <tr><td style="background:#232322;padding:22px 32px"><a href="${ehtml(SITE_BASE)}"><img src="${ehtml(SITE_BASE)}assets/email/logo.png" width="220" alt="Vervat &amp; de Jong" style="display:block;border:0"></a></td></tr>
  <tr><td style="height:6px;line-height:6px;font-size:0;background:#F9C41E">&nbsp;</td></tr>
  <tr><td style="padding:30px 32px 8px">${paras(L(src.intro),F+'font-size:16px;line-height:1.6;color:#1B1B1A;margin:0 0 14px')}</td></tr>
  ${blocks}

@@ -6,6 +6,10 @@
 <title>Vervat &amp; de Jong</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Vervat & de Jong BV, Breukelen. Schilders-, glaszet- en montagebedrijf sinds 1842 en al 30 jaar Weru dealer.">
+<link rel="icon" href="assets/icons/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/icon-32.png">
+<link rel="apple-touch-icon" href="assets/icons/icon-180.png">
+<meta name="theme-color" content="#232322">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap">
@@ -58,9 +62,10 @@ button{font:inherit;cursor:pointer}
 .hdr.scrolled .hdr-in{padding-block:10px}
 .hdr.solid+main{padding-top:84px}
 .hdr-in{display:flex;align-items:center;gap:28px;padding-block:18px;transition:padding .3s;max-width:1400px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
-.logo{flex:none;display:block;width:108px;border:1px solid rgba(255,255,255,.7)}
+.logo{flex:none;display:block;width:clamp(160px,13vw,190px)}
+.nav a,.nav button{white-space:nowrap}
 .logo img{width:100%;height:auto}
-.nav{display:flex;gap:28px;align-items:center;flex:1;min-width:0}
+.nav{display:flex;gap:clamp(16px,1.7vw,28px);align-items:center;flex:1;min-width:0}
 .nav a,.nav button{color:var(--white);text-decoration:none;font-weight:500;font-size:15px;background:none;border:0;padding:6px 0;position:relative}
 .nav a.on{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
 .nav a:hover,.nav button:hover{color:var(--yellow)}
@@ -77,8 +82,8 @@ button{font:inherit;cursor:pointer}
 .icon-btn:hover{background:rgba(255,255,255,.4)}
 .hdr-actions{display:flex;align-items:center;gap:14px}
 .menu-btn{display:none}
-@media (max-width:1120px){.hdr-call{display:none}}
-@media (max-width:1010px){.nav{display:none}.menu-btn{display:grid}.hdr-actions{margin-left:auto}.hdr .btn-yellow{display:none}}
+@media (max-width:1500px){.hdr-call{display:none}}
+@media (max-width:1180px){.nav{display:none}.menu-btn{display:grid}.hdr-actions{margin-left:auto}.hdr .btn-yellow{display:none}}
 
 /* drawer */
 .drawer{position:fixed;inset:0;z-index:80;background:rgba(20,20,20,.5);display:flex;justify-content:flex-end}
@@ -291,7 +296,7 @@ button{font:inherit;cursor:pointer}
 .ftr{position:relative;background:#262624;color:var(--white);overflow:hidden}
 .ftr .bg{position:absolute;inset:0;background:url(assets/hero-showroom.webp) center/cover;filter:grayscale(1);opacity:.13}
 .ftr-in{position:relative;z-index:1;display:grid;grid-template-columns:1.4fr .9fr .7fr 1.2fr;gap:40px;padding-block:100px 70px;font-size:14.5px}
-.ftr .logo{border-color:rgba(255,255,255,.6);width:106px;margin-bottom:30px}
+.ftr .logo{width:240px;margin-bottom:30px}
 .ftr p{font-weight:500;line-height:1.55}
 .ftr p+p{margin-top:18px}
 .ftr h4{margin:0 0 10px;font-size:14.5px}
@@ -509,7 +514,7 @@ function langSwitch(){
 }
 function headerHTML(){
   return `<div class="hdr-in">
-   <a class="logo" href="#home" aria-label="Vervat &amp; de Jong, home"><img src="assets/logo.webp" alt="Vervat &amp; de Jong bv" width="640" height="223"></a>
+   <a class="logo" href="#home" aria-label="Vervat &amp; de Jong, home"><img src="assets/logo-donker.svg" alt="Vervat &amp; de Jong bv" width="2010" height="290"></a>
    <nav class="nav" aria-label="Main">
     <a href="#home" data-nav="home">${X('home')}</a>
     <div class="dd"><button type="button" aria-haspopup="true" onclick="location.hash='products'">${X('products')}</button>
@@ -538,7 +543,7 @@ function shellHTML(){
      <button type="submit" aria-label="${esc(X('subscribe'))}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></form>
     <div class="form-msg" id="newsMsg" role="status"></div></div></section>
   <footer class="ftr"><div class="bg" aria-hidden="true"></div><div class="wrap ftr-in">
-    <div><a class="logo" href="#home"><img src="assets/logo.webp" alt="Vervat &amp; de Jong bv" width="640" height="223"></a>
+    <div><a class="logo" href="#home"><img src="assets/logo-donker.svg" alt="Vervat &amp; de Jong bv" width="2010" height="290"></a>
      <p>${X('ftrVisit')}</p><p>${s.address.join('<br>')}</p></div>
     <div><h4>${X('ftrHours')}</h4><dl class="hours">${hoursDl()}</dl><p class="note">${X('ftrNote')}</p></div>
     <nav aria-label="Footer"><a href="#home">${X('home')}</a><a href="#products">${X('products')}</a><a href="#about">${X('about')}</a><a href="#vacancies">${X('vacancies')}</a><a href="#showroom">${X('showroom')}</a><a href="#service">${X('serviceLong')}</a><a href="#contact">${X('contact')}</a></nav>
