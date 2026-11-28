@@ -597,7 +597,7 @@ const VIEWS={
     <ol class="svc">${L(H.services).map((s,i)=>`<li><span>${String(i+1).padStart(2,'0')}</span><b>${s}</b></li>`).join('')}</ol></div>
   </div></section>
 
-  <section class="plan" aria-hidden="true"><span class="ghost-word">Verv</span><img src="${A(im.plan)}" alt="" loading="lazy"></section>
+  ${im.plan?`<section class="plan" aria-hidden="true"><span class="ghost-word">Verv</span><img src="${A(im.plan)}" alt="" loading="lazy"></section>`:''}
 
   <section class="sec prods" style="padding-bottom:40px"><img class="ghost-img" src="${A('wire-building')}" alt="" aria-hidden="true"><div class="wrap">
    ${head(X('products'),X('home.productsTitle'),X('home.productsText'))}
