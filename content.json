@@ -916,6 +916,182 @@
    }
   },
   {
+   "id": "wilms",
+   "img": "https://wilms-web.ams3.cdn.digitaloceanspaces.com/production/assets/product/_productOverview/6814191/Voorzetscreen_Zutendaal_Huls-7.webp",
+   "hero": "https://wilms-web.ams3.cdn.digitaloceanspaces.com/production/assets/inspiration/zonwering/Energiezuinige-nieuwbouw-met-Wilms-inbouwscreens-1.jpg",
+   "thumb": "https://wilms-web.ams3.cdn.digitaloceanspaces.com/production/assets/product/_productOverview/6774261/Knikarmscherm_700LX_Waregem_Wilms_2021_01.webp",
+   "ctaHref": "#contact",
+   "video": "",
+   "nl": {
+    "name": "Wilms rolluiken en zonwering",
+    "short": "Wilms zonwering",
+    "tag": "Rolluiken, zonwering en ventilatie",
+    "sub": "Rolluiken, screens en zonneschermen op maat, voor een koel en veilig huis",
+    "cta": "Plan een showroombezoek",
+    "intro": [
+     "Koel binnen,",
+     "licht en veilig"
+    ],
+    "lead": [
+     "Wilms is een Belgisch familiebedrijf dat sinds 1975 rolluiken, zonwering en ventilatie maakt. Alles wordt op maat gemaakt in het eigen atelier in de Belgische Kempen.",
+     "Wij adviseren welke oplossing bij uw woning past, meten in en monteren met onze eigen vakmensen. Bekijk de mogelijkheden in onze showroom in Breukelen."
+    ],
+    "feats": [
+     [
+      "Rolluiken",
+      "Inbouw-, opbouw- en voorzetrolluiken voor privacy, veiligheid en een aangenaam binnenklimaat. Ook op zonne-energie."
+     ],
+     [
+      "Screens",
+      "Inbouw-, opbouw- en voorzetscreens houden het binnen koel en toch licht."
+     ],
+     [
+      "Zonneschermen",
+      "Knikarmschermen geven uw terras schaduw en extra comfort."
+     ],
+     [
+      "Verandazonwering",
+      "Zonwering voor uw veranda of terrasoverkapping, zodat u er het hele jaar van geniet."
+     ],
+     [
+      "Ventilatie",
+      "Raam- en muurventilatie voor frisse lucht zonder warmteverlies of tocht. Filters houden stof, pollen en insecten buiten."
+     ],
+     [
+      "Op maat gemaakt",
+      "Elk product wordt op maat gemaakt in het eigen atelier van Wilms."
+     ]
+    ],
+    "gallery": [
+     [
+      "https://wilms-web.ams3.cdn.digitaloceanspaces.com/production/assets/inspiration/zonwering/Energiezuinige-nieuwbouw-met-Wilms-inbouwscreens-1.jpg",
+      "Inbouwscreens in een nieuwbouwwoning"
+     ],
+     [
+      "https://wilms-web.ams3.cdn.digitaloceanspaces.com/production/assets/main/Zipxzero_Diest_Deceuninck-24_2023-08-23-130713_rgfo.jpg",
+      "Wilms screen in een strakke gevel"
+     ],
+     [
+      "https://wilms-web.ams3.cdn.digitaloceanspaces.com/production/assets/product/_productOverview/6775045/Rolluiken_Opbouw_Buggenhout_Aluvano_2021_08.webp",
+      "Opbouwrolluiken"
+     ],
+     [
+      "https://wilms-web.ams3.cdn.digitaloceanspaces.com/production/assets/product/_productOverview/6815292/Voorzetrolluiken-Wilms-zwart.webp",
+      "Voorzetrolluik in zwart"
+     ],
+     [
+      "https://wilms-web.ams3.cdn.digitaloceanspaces.com/production/assets/product/_productOverview/6814191/Voorzetscreen_Zutendaal_Huls-7.webp",
+      "Voorzetscreen voor een grote pui"
+     ],
+     [
+      "https://wilms-web.ams3.cdn.digitaloceanspaces.com/production/assets/product/_productOverview/6775066/Screens_inbouw_Oud-Heverlee_Van-Houwe_2021_16.webp",
+      "Inbouwscreen, van binnenuit gezien"
+     ],
+     [
+      "https://wilms-web.ams3.cdn.digitaloceanspaces.com/production/assets/product/_productOverview/6774261/Knikarmscherm_700LX_Waregem_Wilms_2021_01.webp",
+      "Knikarmscherm boven het terras"
+     ],
+     [
+      "https://wilms-web.ams3.cdn.digitaloceanspaces.com/production/assets/product/_1200x630_crop_center-center_82_none/2025_02_Raamventilatie_Eupen-1.jpg",
+      "Raamventilatie, vrijwel onzichtbaar"
+     ]
+    ],
+    "links": [
+     [
+      "Bekijk het Wilms-assortiment",
+      "https://www.wilms.be/nl/producten"
+     ]
+    ],
+    "refs": [],
+    "chips": [],
+    "videoT": ""
+   },
+   "en": {
+    "name": "Wilms roller shutters and sun protection",
+    "short": "Wilms sun protection",
+    "tag": "Roller shutters, sun protection and ventilation",
+    "sub": "Made-to-measure roller shutters, screens and awnings for a cool, safe home",
+    "cta": "Plan a showroom visit",
+    "intro": [
+     "Cool inside,",
+     "light and safe"
+    ],
+    "lead": [
+     "Wilms is a Belgian family business that has made roller shutters, sun protection and ventilation since 1975. Everything is made to measure in its own workshop in the Belgian Kempen region.",
+     "We advise which solution suits your home, measure up and install with our own craftsmen. See the options in our showroom in Breukelen."
+    ],
+    "feats": [
+     [
+      "Roller shutters",
+      "Built-in, surface-mounted and front-mounted shutters for privacy, security and a comfortable indoor climate. Also solar-powered."
+     ],
+     [
+      "Screens",
+      "Built-in, surface-mounted and front-mounted screens keep the house cool and still light."
+     ],
+     [
+      "Awnings",
+      "Folding-arm awnings give your terrace shade and extra comfort."
+     ],
+     [
+      "Veranda sun protection",
+      "Shading for your veranda or terrace roof, so you can enjoy it all year round."
+     ],
+     [
+      "Ventilation",
+      "Window and wall ventilation for fresh air without heat loss or draughts. Filters keep out dust, pollen and insects."
+     ],
+     [
+      "Made to measure",
+      "Every product is made to measure in Wilms’ own workshop."
+     ]
+    ],
+    "gallery": [
+     [
+      "https://wilms-web.ams3.cdn.digitaloceanspaces.com/production/assets/inspiration/zonwering/Energiezuinige-nieuwbouw-met-Wilms-inbouwscreens-1.jpg",
+      "Built-in screens on a new-build home"
+     ],
+     [
+      "https://wilms-web.ams3.cdn.digitaloceanspaces.com/production/assets/main/Zipxzero_Diest_Deceuninck-24_2023-08-23-130713_rgfo.jpg",
+      "Wilms screen in a sleek facade"
+     ],
+     [
+      "https://wilms-web.ams3.cdn.digitaloceanspaces.com/production/assets/product/_productOverview/6775045/Rolluiken_Opbouw_Buggenhout_Aluvano_2021_08.webp",
+      "Surface-mounted roller shutters"
+     ],
+     [
+      "https://wilms-web.ams3.cdn.digitaloceanspaces.com/production/assets/product/_productOverview/6815292/Voorzetrolluiken-Wilms-zwart.webp",
+      "Front-mounted roller shutter in black"
+     ],
+     [
+      "https://wilms-web.ams3.cdn.digitaloceanspaces.com/production/assets/product/_productOverview/6814191/Voorzetscreen_Zutendaal_Huls-7.webp",
+      "Front-mounted screen for a large glass wall"
+     ],
+     [
+      "https://wilms-web.ams3.cdn.digitaloceanspaces.com/production/assets/product/_productOverview/6775066/Screens_inbouw_Oud-Heverlee_Van-Houwe_2021_16.webp",
+      "Built-in screen, seen from inside"
+     ],
+     [
+      "https://wilms-web.ams3.cdn.digitaloceanspaces.com/production/assets/product/_productOverview/6774261/Knikarmscherm_700LX_Waregem_Wilms_2021_01.webp",
+      "Folding-arm awning over the terrace"
+     ],
+     [
+      "https://wilms-web.ams3.cdn.digitaloceanspaces.com/production/assets/product/_1200x630_crop_center-center_82_none/2025_02_Raamventilatie_Eupen-1.jpg",
+      "Window ventilation, almost invisible"
+     ]
+    ],
+    "links": [
+     [
+      "View the Wilms range",
+      "https://www.wilms.be/nl/producten"
+     ]
+    ],
+    "refs": [],
+    "chips": [],
+    "videoT": ""
+   }
+  },
+  {
    "id": "painting",
    "img": "hero-painting",
    "hero": "hero-painting",
@@ -1783,6 +1959,7 @@
   "Weru",
   "Mondana",
   "Unilux",
+  "Wilms",
   "Keralit",
   "VELUX",
   "Trespa"
