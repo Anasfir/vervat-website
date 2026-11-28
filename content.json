@@ -126,23 +126,6 @@
   },
   {
    "title": {
-    "nl": "Terras&shy;overkappingen",
-    "en": "Terrace coverings"
-   },
-   "sub": {
-    "nl": "Haal het heerlijke buitenleven naar binnen met een Palazzo terrasoverkapping",
-    "en": "Bring the wonderful outdoors inside with a Palazzo patio cover"
-   },
-   "btn": {
-    "nl": "Palazzo terrasoverkappingen",
-    "en": "Palazzo patio covers"
-   },
-   "href": "#terrace-covers",
-   "bg": "foto/showroom-gang",
-   "thumb": "palazzo"
-  },
-  {
-   "title": {
     "nl": "Gevel&shy;bekleding",
     "en": "Facade cladding"
    },
@@ -929,236 +912,6 @@
    }
   },
   {
-   "id": "terrace-covers",
-   "img": "palazzo",
-   "hero": "hero-terrace",
-   "thumb": "palazzo",
-   "ctaHref": "#contact",
-   "video": "",
-   "nl": {
-    "name": "Palazzo terrasoverkappingen",
-    "short": "Terrasoverkappingen",
-    "tag": "Palazzo",
-    "sub": "Haal het heerlijke buitenleven naar binnen met een Palazzo terrasoverkapping",
-    "cta": "Palazzo terrasoverkappingen",
-    "intro": [
-     "Aluminium veranda’s en",
-     "terrasoverkappingen"
-    ],
-    "lead": [
-     "Palazzo veranda’s en terrasoverkappingen zijn gemaakt van duurzaam aluminium. Het merk staat bekend om zijn stevigheid en hoogwaardige afwerking.",
-     "Een glazen dak met een zeer grote overspanning geeft een sterk gevoel van ruimte. In onze showroom ziet u een Palazzo-profiel van dichtbij."
-    ],
-    "feats": [
-     [
-      "Vakantie in eigen tuin",
-      "Geniet van buiten vanaf een beschutte plek in uw eigen tuin."
-     ],
-     [
-      "Een langere zomer",
-      "Eerder in het voorjaar en langer in het najaar buiten zitten."
-     ],
-     [
-      "Ruimte voor feestjes",
-      "Plaats voor feestjes en barbecues, wat het weer ook doet."
-     ],
-     [
-      "Glazen dak, grote overspanning",
-      "Zeer grote overspanningen houden de ruimte open en licht."
-     ]
-    ],
-    "chips": [
-     "Aluminium serre",
-     "Veranda",
-     "Tuinoverkapping",
-     "Terrasoverkapping"
-    ],
-    "gallery": [
-     [
-      "palazzo",
-      "Palazzo terrasoverkapping met tuindeuren"
-     ],
-     [
-      "hero-terrace",
-      "Palazzo-profiel in onze showroom"
-     ]
-    ],
-    "links": [],
-    "refs": [],
-    "videoT": ""
-   },
-   "en": {
-    "name": "Palazzo patio covers",
-    "short": "Terrace coverings",
-    "tag": "Palazzo",
-    "sub": "Bring the wonderful outdoors inside with a Palazzo patio cover",
-    "cta": "Palazzo patio covers",
-    "intro": [
-     "Aluminium verandas and",
-     "terrace covers"
-    ],
-    "lead": [
-     "Palazzo verandas and terrace covers are made of durable aluminium. The brand is known for its sturdiness and high-quality finishing.",
-     "A glass roof with a very large span gives a strong sense of space. You can see a Palazzo profile up close in our showroom."
-    ],
-    "feats": [
-     [
-      "Holiday at home",
-      "Enjoy the outdoors from a sheltered spot in your own garden."
-     ],
-     [
-      "A longer summer",
-      "Sit outside earlier in spring and later into autumn."
-     ],
-     [
-      "Room for parties",
-      "Space for parties and barbecues, whatever the weather."
-     ],
-     [
-      "Large-span glass roof",
-      "Very wide spans keep the space open and light."
-     ]
-    ],
-    "chips": [
-     "Aluminium conservatory",
-     "Veranda",
-     "Garden cover",
-     "Terrace cover"
-    ],
-    "gallery": [
-     [
-      "palazzo",
-      "Palazzo terrace cover with garden doors"
-     ],
-     [
-      "hero-terrace",
-      "Palazzo profile in our showroom"
-     ]
-    ],
-    "links": [],
-    "refs": [],
-    "videoT": ""
-   }
-  },
-  {
-   "id": "garage-doors",
-   "img": "garage",
-   "hero": "aluport",
-   "thumb": "garage",
-   "ctaHref": "#contact",
-   "video": "",
-   "nl": {
-    "name": "Novoferm garagedeuren",
-    "short": "Novoferm garagedeuren",
-    "tag": "Novoferm dealer",
-    "sub": "Onderhoudsarme, goed geïsoleerde deuren voor nieuwbouw en renovatie",
-    "cta": "Vraag naar de Aluport",
-    "intro": [
-     "Optimaal benutten",
-     "van ruimte"
-    ],
-    "lead": [
-     "Steeds meer mensen maken van hun garage extra woon- of werkruimte. Het is een relatief goedkope en snelle manier om ruimte te winnen, maar een standaard garagedeur voldoet dan niet meer.",
-     "De Novoferm Aluport is een geïsoleerde pui die de garage afsluit op de plek waar de garagedeur zat. Als Novoferm-dealer hebben we voor elke garage een oplossing, voor nieuwbouw en renovatie."
-    ],
-    "feats": [
-     [
-      "Geïsoleerde Aluport",
-      "Een geïsoleerde pui die van de garage een kamer maakt."
-     ],
-     [
-      "Onderhoudsarm",
-      "Deuren die vrijwel geen onderhoud vragen."
-     ],
-     [
-      "Optimaal geïsoleerd",
-      "Houdt warmte binnen en geluid buiten."
-     ],
-     [
-      "Voor elke garage",
-      "Oplossingen voor zowel nieuwbouw als renovatie."
-     ],
-     [
-      "RAL-kleur naar keuze",
-      "Vraag naar de kleurmogelijkheden en actuele aanbiedingen."
-     ],
-     [
-      "Eersteklas service",
-      "Advies en montage door een Novoferm-dealer."
-     ]
-    ],
-    "gallery": [
-     [
-      "aluport",
-      "Geïsoleerde garagedeur bij een nieuwbouwwoning"
-     ],
-     [
-      "garage",
-      "Novoferm sectionaaldeur"
-     ]
-    ],
-    "links": [],
-    "refs": [],
-    "chips": [],
-    "videoT": ""
-   },
-   "en": {
-    "name": "Novoferm garage doors",
-    "short": "Novoferm garage doors",
-    "tag": "Novoferm dealer",
-    "sub": "Low-maintenance, well-insulated doors for new build and renovation",
-    "cta": "Ask about the Aluport",
-    "intro": [
-     "Optimal use",
-     "of space"
-    ],
-    "lead": [
-     "More and more people turn their garage into extra living or work space. It is a relatively cheap and quick way to gain room, but a standard garage door is no longer good enough.",
-     "The Novoferm Aluport is an insulated door unit that closes off the garage where the garage door used to be. As a Novoferm dealer we have a solution for every garage, for new build and renovation alike."
-    ],
-    "feats": [
-     [
-      "Insulated Aluport",
-      "An insulated front that turns the garage into a room."
-     ],
-     [
-      "Low maintenance",
-      "Doors that need very little upkeep."
-     ],
-     [
-      "Optimally insulated",
-      "Keeps warmth in and noise out."
-     ],
-     [
-      "Every garage",
-      "Solutions for both new build and renovation."
-     ],
-     [
-      "RAL colour of choice",
-      "Ask us about colour options and current offers."
-     ],
-     [
-      "First-class service",
-      "Advice and installation from a Novoferm dealer."
-     ]
-    ],
-    "gallery": [
-     [
-      "aluport",
-      "Insulated garage door on a new home"
-     ],
-     [
-      "garage",
-      "Novoferm sectional garage door"
-     ]
-    ],
-    "links": [],
-    "refs": [],
-    "chips": [],
-    "videoT": ""
-   }
-  },
-  {
    "id": "dormers",
    "img": "dormer-roof",
    "hero": "dormer-showroom",
@@ -1359,12 +1112,12 @@
     298
    ],
    [
-    "garage",
+    "foto/adviestafel",
     315,
     166
    ],
    [
-    "palazzo",
+    "foto/showroom-weru",
     400,
     232
    ],
@@ -1652,8 +1405,6 @@
  },
  "brands": [
   "Weru",
-  "Novoferm",
-  "Palazzo",
   "Keralit",
   "VELUX",
   "Trespa"
@@ -2004,8 +1755,8 @@
    "en": "Efficiently arrange <span class=\"y\">maintenance, repairs</span> and warranty"
   },
   "svc.text": {
-   "nl": "<p>Heeft u een vraag over onderhoud of een reparatie aan uw kozijnen, deuren, schuifpui, garagedeur, dakkapel of ander product? Wij helpen u graag, zowel binnen als buiten de garantieperiode.</p><p>Meld uw verzoek aan via het formulier hieronder. Na verzending ontvangt u een bevestiging.</p>",
-   "en": "<p>Do you have a question about maintenance or a repair to your window frames, doors, sliding door, garage door, dormer or other product? We are happy to help, both within and after the warranty period.</p><p>Submit your request with the form below. You will receive a confirmation once it is sent.</p>"
+   "nl": "<p>Heeft u een vraag over onderhoud of een reparatie aan uw kozijnen, deuren, schuifpui, dakkapel of ander product? Wij helpen u graag, zowel binnen als buiten de garantieperiode.</p><p>Meld uw verzoek aan via het formulier hieronder. Na verzending ontvangt u een bevestiging.</p>",
+   "en": "<p>Do you have a question about maintenance or a repair to your window frames, doors, sliding door, dormer or other product? We are happy to help, both within and after the warranty period.</p><p>Submit your request with the form below. You will receive a confirmation once it is sent.</p>"
   },
   "svc.busy": {
    "nl": "Let op: in drukke periodes kan de serviceplanning drie tot vier weken vooruit lopen. Bij spoed? Bel ons op <b>0346 - 261 959</b>.",

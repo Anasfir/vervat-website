@@ -605,12 +605,12 @@ const VIEWS={
    <div class="carousel"><div class="track" id="track">${PRODUCTS.map(p=>card(p)).join('')}</div>${PREV_NEXT()}</div>
   </section>
 
-  <section class="sec alt"><div class="wrap">
+  ${garage?`<section class="sec alt"><div class="wrap">
    <div class="center-head"><span class="pill">${X('home.spaceLabel')}</span><h2>${X('home.spaceTitle')}</h2>
    <p>${X('home.spaceText')}</p>
-   ${garage?`<a class="btn-yellow" href="#garage-doors">${P(garage).name}</a>`:''}</div>
+   <a class="btn-yellow" href="#garage-doors">${P(garage).name}</a></div>
    <div class="wide-img"><img src="${A(im.space)}" alt="" loading="lazy"></div>
-  </div></section>
+  </div></section>`:''}
 
   <section class="longb" aria-hidden="true"><span class="ghost-word">Jong bv</span><div class="wrap"><img src="${A(im.longBuilding)}" alt="" loading="lazy"></div></section>
 
@@ -673,7 +673,7 @@ const VIEWS={
  },
 
  showroom(){
-  return hero([{kicker:X('showroom'),title:X('showroom'),sub:X('show.sub'),bg:'hero-showroom',thumb:'hero-terrace',btn:X('show.btn'),href:'#contact'}])+`
+  return hero([{kicker:X('showroom'),title:X('showroom'),sub:X('show.sub'),bg:'hero-showroom',thumb:'foto/showroom-advies',btn:X('show.btn'),href:'#contact'}])+`
   <section class="sec"><div class="wrap">
    ${head(X('showroom'),X('show.title'),X('show.text'))}
    <div class="vids">${C.videos.map((v,i)=>vidCard(v,i,true)).join('')}</div>
