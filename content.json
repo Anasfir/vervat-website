@@ -2311,6 +2311,19 @@
    },
    "url": "",
    "thumb": "foto/showroom-gang"
+  },
+  {
+   "id": "schilders",
+   "title": {
+    "nl": "Onze schilders",
+    "en": "Our painters"
+   },
+   "desc": {
+    "nl": "Film over onze schilders in vaste dienst, sinds 1842.",
+    "en": "Film about our permanent painters, since 1842."
+   },
+   "url": "https://www.youtube.com/watch?v=Z4Ste5Kq2fg",
+   "thumb": "https://i.ytimg.com/vi/Z4Ste5Kq2fg/hqdefault.jpg"
   }
  ]
 }
