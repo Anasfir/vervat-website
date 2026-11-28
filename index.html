@@ -62,10 +62,11 @@ button{font:inherit;cursor:pointer}
 .hdr.scrolled .hdr-in{padding-block:10px}
 .hdr.solid+main{padding-top:84px}
 .hdr-in{display:flex;align-items:center;gap:28px;padding-block:18px;transition:padding .3s;max-width:1400px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
-.logo{flex:none;display:block;width:clamp(160px,13vw,190px)}
+.logo{flex:none;display:block;width:clamp(185px,16vw,240px)}
+@media (max-width:480px){.hdr .logo{width:clamp(140px,40vw,175px)}.hdr-in{gap:10px}}
 .nav a,.nav button{white-space:nowrap}
 .logo img{width:100%;height:auto}
-.nav{display:flex;gap:clamp(16px,1.7vw,28px);align-items:center;flex:1;min-width:0}
+.nav{display:flex;gap:clamp(16px,1.7vw,22px);align-items:center;flex:1;min-width:0}
 .nav a,.nav button{color:var(--white);text-decoration:none;font-weight:500;font-size:15px;background:none;border:0;padding:6px 0;position:relative}
 .nav a.on{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
 .nav a:hover,.nav button:hover{color:var(--yellow)}
@@ -82,7 +83,7 @@ button{font:inherit;cursor:pointer}
 .icon-btn:hover{background:rgba(255,255,255,.4)}
 .hdr-actions{display:flex;align-items:center;gap:14px}
 .menu-btn{display:none}
-@media (max-width:1500px){.hdr-call{display:none}}
+.hdr .hdr-call{display:none}
 @media (max-width:1180px){.nav{display:none}.menu-btn{display:grid}.hdr-actions{margin-left:auto}.hdr .btn-yellow{display:none}}
 
 /* drawer */
