@@ -263,9 +263,9 @@
   },
   {
    "id": "weru-windows",
-   "img": "weru-door",
-   "hero": "foto/showroom-weru",
-   "thumb": "hero-weru",
+   "img": "https://weru.nl/wp-content/uploads/2023/07/Weru-kunststof-kozijnen-header-Geertruidenberg-01.jpg",
+   "hero": "https://weru.nl/wp-content/uploads/2023/07/Weru-kunststof-kozijnen-header-Veldhoven-01.jpg",
+   "thumb": "foto/erik-weru-deur",
    "ctaHref": "https://weru.nl/vakbedrijven-kunststof-kozijnen/over-vervat-de-jong/",
    "video": "https://www.youtube.com/watch?v=QnYYTr1pIuc",
    "nl": {
@@ -321,15 +321,35 @@
     "videoT": "Bedrijfsfilm over Weru kozijnen",
     "gallery": [
      [
-      "weru-door",
-      "Weru voordeur in antraciet"
+      "https://weru.nl/wp-content/uploads/2023/07/Weru-kunststof-kozijnen-header-Veldhoven-01.jpg",
+      "Weru kunststof kozijnen in een klassieke bakstenen woning"
      ],
      [
-      "window-view",
-      "Weru hoekraam, van binnenuit gezien"
+      "https://weru.nl/wp-content/uploads/2023/07/Weru-kunststof-kozijnen-header-Geertruidenberg-01.jpg",
+      "Weru kozijnen in een wit gestucte woning"
      ],
      [
-      "hero-showroom",
+      "https://weru.nl/wp-content/uploads/2025/11/251120-weru-voordeur-kunststof-modern-525x525-1.jpg",
+      "Weru kunststof voordeur, modern"
+     ],
+     [
+      "https://weru.nl/wp-content/uploads/2025/11/251120-weru-voordeur-kunststof-klassiek-525x525-1.jpg",
+      "Weru kunststof voordeur, klassiek"
+     ],
+     [
+      "https://weru.nl/wp-content/uploads/2025/11/251120-weru-voordeur-kunststof-vario-525x525-1.jpg",
+      "Weru kunststof voordeur, vario"
+     ],
+     [
+      "https://weru.nl/wp-content/uploads/2017/03/Weru-kunststof-achterdeur-bot-2023-header.jpg",
+      "Weru kunststof achterdeur"
+     ],
+     [
+      "https://weru.nl/wp-content/uploads/2016/02/Achterdeur_2000x740_2.jpg",
+      "Weru achterdeur naar de tuin"
+     ],
+     [
+      "foto/showroom-weru",
       "Weru deuren en kozijnen in onze showroom in Breukelen"
      ],
      [
@@ -397,16 +417,36 @@
     "videoT": "Company film about Weru frames",
     "gallery": [
      [
-      "weru-door",
-      "Weru front door in anthracite"
+      "https://weru.nl/wp-content/uploads/2023/07/Weru-kunststof-kozijnen-header-Veldhoven-01.jpg",
+      "Weru uPVC windows in a classic brick house"
      ],
      [
-      "window-view",
-      "Weru corner window, seen from the inside"
+      "https://weru.nl/wp-content/uploads/2023/07/Weru-kunststof-kozijnen-header-Geertruidenberg-01.jpg",
+      "Weru windows in a white rendered house"
      ],
      [
-      "hero-showroom",
-      "Weru doors and frames in our Breukelen showroom"
+      "https://weru.nl/wp-content/uploads/2025/11/251120-weru-voordeur-kunststof-modern-525x525-1.jpg",
+      "Weru uPVC front door, modern"
+     ],
+     [
+      "https://weru.nl/wp-content/uploads/2025/11/251120-weru-voordeur-kunststof-klassiek-525x525-1.jpg",
+      "Weru uPVC front door, classic"
+     ],
+     [
+      "https://weru.nl/wp-content/uploads/2025/11/251120-weru-voordeur-kunststof-vario-525x525-1.jpg",
+      "Weru uPVC front door, vario"
+     ],
+     [
+      "https://weru.nl/wp-content/uploads/2017/03/Weru-kunststof-achterdeur-bot-2023-header.jpg",
+      "Weru uPVC back door"
+     ],
+     [
+      "https://weru.nl/wp-content/uploads/2016/02/Achterdeur_2000x740_2.jpg",
+      "Weru back door to the garden"
+     ],
+     [
+      "foto/showroom-weru",
+      "Weru doors and windows in our Breukelen showroom"
      ],
      [
       "foto/erik-weru-deur",
