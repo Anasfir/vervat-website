@@ -381,6 +381,7 @@ const VIEW={
  },
  videos(){
   return `<p class="intro">Alle video’s spelen af in de website. Plak een YouTube- of Vimeo-link en kies een thumbnail: een eigen foto, of klik <b>Thumbnail van video</b> om die van YouTube/Vimeo te gebruiken. Video’s bij producten stelt u in bij <b>Producten</b>.</p>
+  ${objList('Virtuele showroom op de homepagina','showroom',p=>`${bi('Titel',p+'.title')}${bi('Korte omschrijving (optioneel)',p+'.desc')}${fld('Video (YouTube-, Vimeo- of MP4-link)',p+'.url',{mono:true,ph:'https://vimeo.com/… of videos/naam.mp4',hint:'Leeg laten toont “Video volgt binnenkort”.'})}<div style="display:flex;gap:6px;flex-wrap:wrap"><label class="btn sm" style="cursor:pointer">MP4 uploaden<input type="file" accept="video/mp4,video/webm" data-vupload="${p}" hidden></label><span class="hint vupmsg"></span></div>${imgf('Thumbnail',p+'.thumb',{extra:`<button type="button" class="btn sm" data-act="autothumb" data-path="${p}">Thumbnail van video</button>`})}`,{id:'',title:{nl:'',en:''},desc:{nl:'',en:''},url:'',thumb:'foto/showroom-weru'},{sub:'De volgorde hier is de volgorde op de site (01, 02, …). De eerste is standaard geselecteerd.'})}
   ${card('Video op de homepagina',videoFields('home.video'))}
   ${objList('Virtuele showroom','videos',p=>videoFields(p),{title:{nl:'',en:''},url:'',thumb:'hero-showroom'},{sub:C.videos.length+' video’s'})}
   ${objList('Video’s op “Over ons”','aboutVideos',p=>videoFields(p),{title:{nl:'',en:''},url:'',thumb:'hero-showroom'})}`;
@@ -819,6 +820,17 @@ document.addEventListener('change',async e=>{
   if(el.id==='fType'||el.id==='fStatus')drawInbox();
   if(el.id==='subF')drawSubs();
   if(el.id==='nlProd'&&el.value!==''){const p=C.products[+el.value];NLS.src.blocks.push({img:p.img,title:{nl:p.nl.name,en:p.en.name},text:{nl:p.nl.sub,en:p.en.sub},btn:{nl:'Meer informatie',en:'Learn more'},url:'#'+p.id});nlTouch();render()}
+  if(el.dataset.vupload){const f=el.files[0];if(!f)return;const p=el.dataset.vupload;const msg=el.closest('div').querySelector('.vupmsg');
+    if(!/^video\/(mp4|webm)$/.test(f.type)){msg.textContent='Kies een MP4- of WebM-bestand.';return}
+    if(f.size>45*1024*1024){msg.textContent='Bestand is te groot (max. 45 MB). Zet langere video’s op YouTube of Vimeo en plak de link.';el.value='';return}
+    try{msg.textContent='Uploaden… (dit kan even duren)';
+      const buf=new Uint8Array(await f.arrayBuffer());let bin='';for(let i=0;i<buf.length;i+=0x8000)bin+=String.fromCharCode.apply(null,buf.subarray(i,i+0x8000));
+      const ext=f.name.split('.').pop().toLowerCase();const slug=f.name.replace(/\.[^.]+$/,'').toLowerCase().normalize('NFKD').replace(/[^\w]+/g,'-').replace(/^-|-$/g,'').slice(0,40)||'video';
+      const name=`${slug}-${Date.now().toString(36)}.${ext}`;
+      await putFile('assets/videos/'+name,btoa(bin),'Upload video '+name+' (admin)');
+      set(p+'.url','videos/'+name);markDirty();render();toast('Video geüpload. Kies nog een thumbnail en klik op Publiceren.');
+    }catch(err){msg.textContent='Upload mislukt: '+err.message}
+    el.value='';return}
   if(el.dataset.upload){const files=[...el.files];if(!files.length)return;const msg=el.closest('label').nextElementSibling;
     const refs=await uploadFiles(files,msg);el.value='';
     if(el.id==='upPick'&&refs.length){choose(refs[0])}else if(TAB==='photos')VIEW_INIT.photos()}

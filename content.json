@@ -2219,6 +2219,98 @@
   "news.badlink": {
    "nl": "Deze link werkt niet (meer). Neem contact met ons op als u zich wilt aan- of afmelden.",
    "en": "This link does not work (any more). Please contact us if you want to subscribe or unsubscribe."
+  },
+  "home.vsLabel": {
+   "nl": "Video’s",
+   "en": "Videos"
+  },
+  "home.vsTitle": {
+   "nl": "Virtuele <span class=\"y\">showroom</span>",
+   "en": "Virtual <span class=\"y\">showroom</span>"
+  },
+  "home.vsText": {
+   "nl": "<p>Ontdek onze producten en mogelijkheden vanuit uw eigen huis.</p>",
+   "en": "<p>Discover our products and options from the comfort of your own home.</p>"
   }
- }
+ },
+ "showroom": [
+  {
+   "id": "welkom",
+   "title": {
+    "nl": "Welkom in onze showroom",
+    "en": "Welcome to our showroom"
+   },
+   "desc": {
+    "nl": "Cees Vervat vertelt over Weru kozijnen in onze showroom in Breukelen.",
+    "en": "Cees Vervat talks about Weru frames in our Breukelen showroom."
+   },
+   "url": "https://www.youtube.com/watch?v=QnYYTr1pIuc",
+   "thumb": "foto/showroom-weru"
+  },
+  {
+   "id": "ramen",
+   "title": {
+    "nl": "Ramen en kozijnen",
+    "en": "Windows and frames"
+   },
+   "desc": {
+    "nl": "Welk raamtype past bij uw woning?",
+    "en": "Which window type suits your home?"
+   },
+   "url": "https://vimeo.com/625513748",
+   "thumb": "https://vumbnail.com/625513748.jpg"
+  },
+  {
+   "id": "deuren",
+   "title": {
+    "nl": "Deuren",
+    "en": "Doors"
+   },
+   "desc": {
+    "nl": "Moet uw voordeur een vast sluitend deel zijn?",
+    "en": "Should your front door be a fixed closing section?"
+   },
+   "url": "https://vimeo.com/625753140",
+   "thumb": "https://vumbnail.com/625753140.jpg"
+  },
+  {
+   "id": "schuifpuien",
+   "title": {
+    "nl": "Schuifpuien",
+    "en": "Sliding doors"
+   },
+   "desc": {
+    "nl": "Is een hefschuifpui de moeite waard?",
+    "en": "Is a lift-and-slide door worth it?"
+   },
+   "url": "https://vimeo.com/625797498",
+   "thumb": "https://vumbnail.com/625797498.jpg"
+  },
+  {
+   "id": "zonwering",
+   "title": {
+    "nl": "Rolluiken en zonwering",
+    "en": "Roller shutters and sun protection"
+   },
+   "desc": {
+    "nl": "Worden ventilatie en raambekleding vaak vergeten?",
+    "en": "Are ventilation and window treatments often forgotten?"
+   },
+   "url": "https://vimeo.com/625757618",
+   "thumb": "https://vumbnail.com/625757618.jpg"
+  },
+  {
+   "id": "onderhoud",
+   "title": {
+    "nl": "Onderhoud en bediening",
+    "en": "Maintenance and operation"
+   },
+   "desc": {
+    "nl": "Deze video wordt binnenkort toegevoegd.",
+    "en": "This video will be added soon."
+   },
+   "url": "",
+   "thumb": "foto/showroom-gang"
+  }
+ ]
 }
