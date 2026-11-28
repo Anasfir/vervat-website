@@ -152,124 +152,6 @@
  ],
  "products": [
   {
-   "id": "keralit",
-   "img": "keralit",
-   "hero": "hero-keralit",
-   "thumb": "keralit",
-   "ctaHref": "#contact",
-   "video": "",
-   "nl": {
-    "name": "Keralit geveldelen",
-    "short": "Gevelbekleding",
-    "tag": "Gevelbekleding",
-    "sub": "Kunststof geveldelen van Keralit®, niet van echt hout te onderscheiden",
-    "cta": "Keralit geveldelen",
-    "intro": [
-     "Onderhoudsarme",
-     "gevelbekleding"
-    ],
-    "lead": [
-     "Kunststof geveldelen zijn niet nieuw, maar glad kunststof mist vaak de warme uitstraling van hout. Keralit® lost dat op: de panelen hebben een natuurlijke houtnerf en zijn nauwelijks van echt hout te onderscheiden.",
-     "Wij leveren en monteren Keralit® voor gevels, topgevels en dakkapellen, zodat u jarenlang verlost bent van schuren en schilderen."
-    ],
-    "feats": [
-     [
-      "Natuurlijke houtnerf",
-      "Een realistische houtstructuur die uw gevel de warmte van hout geeft."
-     ],
-     [
-      "Veel RAL-kleuren",
-      "Leverbaar in veel RAL-kleuren, met de uitstraling van geschilderde of gebeitste houten delen."
-     ],
-     [
-      "Kleurvast",
-      "De kleur verbleekt niet, zodat de gevel er fris uit blijft zien."
-     ],
-     [
-      "Bestand tegen rot",
-      "Bestand tegen schimmels, bacteriën en andere rottingsprocessen."
-     ],
-     [
-      "Trekt niet krom",
-      "De panelen blijven recht, hoe vochtig of warm het ook wordt."
-     ],
-     [
-      "10 jaar garantie",
-      "Op Keralit® geveldelen krijgt u 10 jaar garantie."
-     ]
-    ],
-    "gallery": [
-     [
-      "keralit",
-      "Keralit gevelbekleding op een topgevel"
-     ],
-     [
-      "dormer-roof",
-      "Dakkapellen afgewerkt met geveldelen"
-     ]
-    ],
-    "links": [],
-    "refs": [],
-    "chips": [],
-    "videoT": ""
-   },
-   "en": {
-    "name": "Keralit facade parts",
-    "short": "Facade cladding",
-    "tag": "Facade cladding",
-    "sub": "Plastic facade panels from Keralit®, indistinguishable from real wood",
-    "cta": "Keralit facade parts",
-    "intro": [
-     "Low-maintenance",
-     "facade cladding"
-    ],
-    "lead": [
-     "Plastic facade panels are nothing new, but smooth plastic often misses the warm look of wood. Keralit® panels solve that: they have a natural wood grain and are hard to tell apart from real timber.",
-     "We supply and fit Keralit® cladding for facades, gables and dormers, so you are done with scraping and repainting for years."
-    ],
-    "feats": [
-     [
-      "Natural wood grain",
-      "A realistic wood texture that gives your facade the warmth of a timber finish."
-     ],
-     [
-      "Many RAL colours",
-      "Available in a wide range of RAL colours, with the look of painted or stained wooden boards."
-     ],
-     [
-      "Colourfast",
-      "The colour does not fade, so the facade keeps looking fresh."
-     ],
-     [
-      "Resists rot",
-      "Resistant to mould, bacteria and other rotting processes."
-     ],
-     [
-      "Does not warp",
-      "The panels stay straight, however humid or warm it gets."
-     ],
-     [
-      "10-year guarantee",
-      "Keralit® facade panels come with a 10-year guarantee."
-     ]
-    ],
-    "gallery": [
-     [
-      "keralit",
-      "Keralit cladding on a gable"
-     ],
-     [
-      "dormer-roof",
-      "Dormers finished with facade panels"
-     ]
-    ],
-    "links": [],
-    "refs": [],
-    "chips": [],
-    "videoT": ""
-   }
-  },
-  {
    "id": "weru-windows",
    "img": "https://weru.nl/wp-content/uploads/2023/07/Weru-kunststof-kozijnen-header-Geertruidenberg-01.jpg",
    "hero": "https://weru.nl/wp-content/uploads/2023/07/Weru-kunststof-kozijnen-header-Veldhoven-01.jpg",
@@ -750,6 +632,124 @@
       "https://mondana.nl/assortiment/"
      ]
     ],
+    "refs": [],
+    "chips": [],
+    "videoT": ""
+   }
+  },
+  {
+   "id": "keralit",
+   "img": "keralit",
+   "hero": "hero-keralit",
+   "thumb": "keralit",
+   "ctaHref": "#contact",
+   "video": "",
+   "nl": {
+    "name": "Keralit geveldelen",
+    "short": "Gevelbekleding",
+    "tag": "Gevelbekleding",
+    "sub": "Kunststof geveldelen van Keralit®, niet van echt hout te onderscheiden",
+    "cta": "Keralit geveldelen",
+    "intro": [
+     "Onderhoudsarme",
+     "gevelbekleding"
+    ],
+    "lead": [
+     "Kunststof geveldelen zijn niet nieuw, maar glad kunststof mist vaak de warme uitstraling van hout. Keralit® lost dat op: de panelen hebben een natuurlijke houtnerf en zijn nauwelijks van echt hout te onderscheiden.",
+     "Wij leveren en monteren Keralit® voor gevels, topgevels en dakkapellen, zodat u jarenlang verlost bent van schuren en schilderen."
+    ],
+    "feats": [
+     [
+      "Natuurlijke houtnerf",
+      "Een realistische houtstructuur die uw gevel de warmte van hout geeft."
+     ],
+     [
+      "Veel RAL-kleuren",
+      "Leverbaar in veel RAL-kleuren, met de uitstraling van geschilderde of gebeitste houten delen."
+     ],
+     [
+      "Kleurvast",
+      "De kleur verbleekt niet, zodat de gevel er fris uit blijft zien."
+     ],
+     [
+      "Bestand tegen rot",
+      "Bestand tegen schimmels, bacteriën en andere rottingsprocessen."
+     ],
+     [
+      "Trekt niet krom",
+      "De panelen blijven recht, hoe vochtig of warm het ook wordt."
+     ],
+     [
+      "10 jaar garantie",
+      "Op Keralit® geveldelen krijgt u 10 jaar garantie."
+     ]
+    ],
+    "gallery": [
+     [
+      "keralit",
+      "Keralit gevelbekleding op een topgevel"
+     ],
+     [
+      "dormer-roof",
+      "Dakkapellen afgewerkt met geveldelen"
+     ]
+    ],
+    "links": [],
+    "refs": [],
+    "chips": [],
+    "videoT": ""
+   },
+   "en": {
+    "name": "Keralit facade parts",
+    "short": "Facade cladding",
+    "tag": "Facade cladding",
+    "sub": "Plastic facade panels from Keralit®, indistinguishable from real wood",
+    "cta": "Keralit facade parts",
+    "intro": [
+     "Low-maintenance",
+     "facade cladding"
+    ],
+    "lead": [
+     "Plastic facade panels are nothing new, but smooth plastic often misses the warm look of wood. Keralit® panels solve that: they have a natural wood grain and are hard to tell apart from real timber.",
+     "We supply and fit Keralit® cladding for facades, gables and dormers, so you are done with scraping and repainting for years."
+    ],
+    "feats": [
+     [
+      "Natural wood grain",
+      "A realistic wood texture that gives your facade the warmth of a timber finish."
+     ],
+     [
+      "Many RAL colours",
+      "Available in a wide range of RAL colours, with the look of painted or stained wooden boards."
+     ],
+     [
+      "Colourfast",
+      "The colour does not fade, so the facade keeps looking fresh."
+     ],
+     [
+      "Resists rot",
+      "Resistant to mould, bacteria and other rotting processes."
+     ],
+     [
+      "Does not warp",
+      "The panels stay straight, however humid or warm it gets."
+     ],
+     [
+      "10-year guarantee",
+      "Keralit® facade panels come with a 10-year guarantee."
+     ]
+    ],
+    "gallery": [
+     [
+      "keralit",
+      "Keralit cladding on a gable"
+     ],
+     [
+      "dormer-roof",
+      "Dormers finished with facade panels"
+     ]
+    ],
+    "links": [],
     "refs": [],
     "chips": [],
     "videoT": ""
