@@ -612,7 +612,7 @@ const VIEWS={
    <div class="wide-img"><img src="${A(im.space)}" alt="" loading="lazy"></div>
   </div></section>`:''}
 
-  <section class="longb" aria-hidden="true"><span class="ghost-word">Jong bv</span><div class="wrap"><img src="${A(im.longBuilding)}" alt="" loading="lazy"></div></section>
+  ${im.longBuilding?`<section class="longb" aria-hidden="true"><span class="ghost-word">Jong bv</span><div class="wrap"><img src="${A(im.longBuilding)}" alt="" loading="lazy"></div></section>`:''}
 
   <section class="sec alt" style="padding-top:90px"><div class="wrap">
    ${head(X('home.clientsLabel'),X('home.clientsTitle'),'')}
