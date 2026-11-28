@@ -15,6 +15,10 @@
   "hours": {
    "nl": [
     [
+     "Ma",
+     "Gesloten"
+    ],
+    [
      "Di",
      "10:00 – 17:00"
     ],
@@ -33,13 +37,13 @@
     [
      "Za",
      "10:00 – 13:00"
-    ],
-    [
-     "Ma",
-     "Alleen huisbezoeken"
     ]
    ],
    "en": [
+    [
+     "Mon",
+     "Closed"
+    ],
     [
      "Tue",
      "10:00 AM – 5:00 PM"
@@ -59,10 +63,6 @@
     [
      "Sat",
      "10:00 AM – 1:00 PM"
-    ],
-    [
-     "Mon",
-     "Home visits only"
     ]
    ]
   },
@@ -1881,8 +1881,8 @@
    "en": "Showroom opening hours"
   },
   "ftrNote": {
-   "nl": "Alleen op afspraak. Maandag is gereserveerd voor huisbezoeken. Telefonisch: ma–vr 7:30 – 17:00.",
-   "en": "By appointment only. Mondays are reserved for home visits. Phone: Mon–Fri 7:30 AM – 5:00 PM."
+   "nl": "Alleen op afspraak. Telefonisch: ma–vr 7:30 – 17:00.",
+   "en": "By appointment only. Phone: Mon–Fri 7:30 AM – 5:00 PM."
   },
   "rights": {
    "nl": "Alle rechten voorbehouden.",

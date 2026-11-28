@@ -513,7 +513,7 @@ function shellHTML(){
   <footer class="ftr"><div class="bg" aria-hidden="true"></div><div class="wrap ftr-in">
     <div><a class="logo" href="#home"><img src="assets/logo.webp" alt="Vervat &amp; de Jong bv" width="640" height="223"></a>
      <p>${X('ftrVisit')}</p><p>${s.address.join('<br>')}</p></div>
-    <div><h4>${X('ftrHours')}</h4><dl class="hours">${hoursDl(true)}</dl><p class="note">${X('ftrNote')}</p></div>
+    <div><h4>${X('ftrHours')}</h4><dl class="hours">${hoursDl()}</dl><p class="note">${X('ftrNote')}</p></div>
     <nav aria-label="Footer"><a href="#home">${X('home')}</a><a href="#products">${X('products')}</a><a href="#about">${X('about')}</a><a href="#vacancies">${X('vacancies')}</a><a href="#showroom">${X('showroom')}</a><a href="#service">${X('serviceLong')}</a><a href="#contact">${X('contact')}</a></nav>
     <div class="big"><a class="ph" href="tel:${tel()}">${phone()}</a><a class="em" href="mailto:${mail()}">${mail()}</a>
      <div class="soc"><a href="${s.facebook}" target="_blank" rel="noopener">Facebook</a> &nbsp;-&nbsp; <a href="${s.instagram}" target="_blank" rel="noopener">Instagram</a></div></div>
