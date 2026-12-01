@@ -19,7 +19,7 @@ const WHATSAPP_PHONE = '+31620623248';
 const CALLMEBOT_APIKEY = '';
 
 // 4. Website address (used for links and images in newsletters).
-const SITE_URL = 'https://anasfir.github.io/vervat-website/';
+const SITE_URL = 'https://vervat-breukelen.nl/';
 
 const SHEET_NAME = 'Submissions';
 const FOLDER_NAME = 'Vervat website uploads';
